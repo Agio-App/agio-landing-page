@@ -3,5 +3,5 @@
   "kind": "vite",
   "build": { "mode": "preset", "preset": "vite" },
   "runtime": { "healthcheckPath": "/" },
-  "secrets": []
+  "secrets": ["SITE_URL"]
 }
